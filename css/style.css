@@ -1,0 +1,35 @@
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../assets/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Timeline Cards */
+.timeline-card {
+    cursor: pointer;
+    transition: transform 0.3s;
+    border-radius: 15px;
+}
+
+.timeline-card:hover {
+    transform: translateY(-10px);
+    background-color: #0d6efd;
+    color: white;
+}
+
+/* General Styling */
+section {
+    padding: 80px 0;
+}
+
+.engineer-card img {
+    height: 250px;
+    object-fit: cover;
+}
